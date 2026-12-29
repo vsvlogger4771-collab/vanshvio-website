@@ -32,9 +32,9 @@ export function Hero() {
             </p>
 
             <h1 className="text-balance font-display text-[clamp(2.25rem,4.4vw,3.75rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-[#0B1530]">
-              Your Ideas. Our Creativity.{' '}
+              VANSHVIO Digital Marketing &amp;{' '}
               <span className="bg-gradient-to-r from-[#1D4ED8] via-[#2563EB] to-[#6D28D9] bg-clip-text text-transparent">
-                Digital Excellence.
+                Digital Solutions.
               </span>
             </h1>
 
