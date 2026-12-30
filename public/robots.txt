@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://vsvlogger4771-collab.github.io/vanshvio-website/sitemap.xml
